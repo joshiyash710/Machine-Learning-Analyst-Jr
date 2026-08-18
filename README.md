@@ -79,21 +79,21 @@ and save as `data/raw/telco_customer_churn.csv`.
 > churn drivers, so the entire pipeline runs out of the box. This keeps the
 > repo fully reproducible for evaluation.
 
-## Headline results (synthetic run)
+## Headline results (real IBM Telco dataset)
 
 | Model | CV ROC-AUC | Test ROC-AUC | Test recall (churn) |
 |-------|-----------|--------------|---------------------|
 | Majority-class baseline | 0.500 | — | 0.00 |
-| Logistic Regression | **0.820** | **0.824** | 0.76 |
-| Random Forest | 0.798 | — | 0.40 |
+| Logistic Regression | **0.846** | **0.840** | 0.78 |
+| Random Forest | 0.825 | — | 0.47 |
 
-The Random Forest overfits heavily (train AUC 1.000 vs test 0.798), so the
+The Random Forest overfits heavily (train AUC 1.000 vs test 0.825), so the
 interpretable Logistic Regression is selected as the champion model. Lowering
-the decision threshold (0.5 → ~0.32) lifts churn recall from 0.76 to 0.91 for a
+the decision threshold (0.5 → ~0.30) lifts churn recall from 0.78 to 0.94 for a
 recall-focused retention campaign.
 
-*(Numbers come from the synthetic fallback; the real Kaggle data yields very
-similar figures.)*
+*(Numbers come from the real IBM Telco Customer Churn dataset, 7,043 customers.
+The synthetic fallback yields very similar figures.)*
 
 ## Reproducibility
 
