@@ -1,0 +1,22 @@
+column,dtype,missing_pct,n_unique,example
+customerID,object,0.0,7043,0000-SYNTH
+gender,object,0.0,2,Male
+SeniorCitizen,int64,0.0,2,0
+Partner,object,0.0,2,Yes
+Dependents,object,0.0,2,No
+tenure,int64,0.0,73,63
+PhoneService,object,0.0,2,Yes
+MultipleLines,object,0.0,3,Yes
+InternetService,object,0.0,3,DSL
+OnlineSecurity,object,0.0,3,Yes
+OnlineBackup,object,0.0,3,No
+DeviceProtection,object,0.0,3,Yes
+TechSupport,object,0.0,3,Yes
+StreamingTV,object,0.0,3,No
+StreamingMovies,object,0.0,3,Yes
+Contract,object,0.0,3,Two year
+PaperlessBilling,object,0.0,2,Yes
+PaymentMethod,object,0.0,4,Mailed check
+MonthlyCharges,float64,0.0,4160,77.94
+TotalCharges,object,0.0,6968,4893.79
+Churn,object,0.0,2,No
